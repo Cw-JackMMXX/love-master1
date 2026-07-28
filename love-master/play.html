@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>我们的视频</title>
+    <style>
+        *{margin:0;padding:0;}
+        body{background: #00ff15;overflow:hidden;}
+        video{width:100vw;height:100vh;object-fit:contain;}
+    </style>
+</head>
+<body style="background:#251cff; text-align:center; margin:0;">
+    <!-- 这里放视频，有声音！！！ -->
+    <video width="100%" height="100%" controls autoplay>
+        <source src="./video/LOVE.mp4" type="video/mp4">
+    </video>
+    <script>
+    let v = document.getElementById('mv');
+    // 默认音量 0.8 可调 0-1
+    v.volume = 1;
+    // 页面加载自动播放
+    window.onload = function(){
+        v.play();
+    }
+    // 自动进入全屏
+    document.documentElement.requestFullscreen();
+    </script>
+</body>
+</html>
